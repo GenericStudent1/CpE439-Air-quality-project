@@ -1,0 +1,6 @@
+# Python 3.11 or newer
+scikit-learn==1.9.1
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+jupyter
